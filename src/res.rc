@@ -1,0 +1,29 @@
+#include <winver.h>
+#include "version.h"
+1 ICON "app.ico"
+1 24 "app.manifest"
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION DARKKEYS_VER_MAJOR,DARKKEYS_VER_MINOR,DARKKEYS_VER_PATCH,0
+PRODUCTVERSION DARKKEYS_VER_MAJOR,DARKKEYS_VER_MINOR,DARKKEYS_VER_PATCH,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "DarkKeys"
+      VALUE "FileDescription", "DarkKeys - keyboard backlight off at startup"
+      VALUE "FileVersion", DARKKEYS_VER_STR
+      VALUE "InternalName", "DarkKeys"
+      VALUE "LegalCopyright", "MIT License"
+      VALUE "OriginalFilename", "DarkKeys.exe"
+      VALUE "ProductName", "DarkKeys"
+      VALUE "ProductVersion", DARKKEYS_VER_STR
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
